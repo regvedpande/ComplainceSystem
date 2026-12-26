@@ -1,3 +1,26 @@
+# Axiom | Compliance Portal
+
+**React · Material UI · Vite**
+
+A simulated employee compliance workspace with policy declarations, compliance forms and reporting.
+
+## Start here
+
+Open the [demo](https://complaince-system.vercel.app) and inspect declaration forms and reporting. This is not a certified compliance service.
+
+| Code & documentation | Where to start |
+| --- | --- |
+| Core entry point | [forms](src/forms) |
+| Implementation reference | [Dashboard.jsx](src/pages/Dashboard.jsx) |
+| Implementation reference | [Reports.jsx](src/pages/Reports.jsx) |
+| Additional reference | [AppContext.jsx](src/context/AppContext.jsx) |
+
+> Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
+
+---
+
+## Detailed project notes
+
 <div align="center">
 
 ```
@@ -19,7 +42,7 @@
 [![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://complaince-system.vercel.app)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 
-> A production-quality **Enterprise Compliance Management System** built with React 18 + Material UI v5.  
+> A portfolio-oriented **Enterprise Compliance Management System** built with React 18 + Material UI v5.  
 > Covers 8 SEBI / PMLA / PoSH / KYE mandated forms for Indian Asset Management Companies — fully interactive, recruiter-ready.
 
 **[Live Demo →](https://complaince-system.vercel.app)**
