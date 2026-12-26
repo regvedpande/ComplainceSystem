@@ -2,6 +2,8 @@
 
 # Axiom | Compliance Portal
 
+[![CI checks](https://github.com/regvedpande/ComplainceSystem/actions/workflows/ci-checks.yml/badge.svg)](https://github.com/regvedpande/ComplainceSystem/actions/workflows/ci-checks.yml)
+
 `React` &nbsp; `Material UI` &nbsp; `Vite`
 
 A simulated employee compliance workspace with policy declarations, compliance forms and reporting.
