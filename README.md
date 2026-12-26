@@ -1,8 +1,21 @@
+![Axiom — COMPLIANCE PORTAL](docs/portfolio/cover.svg)
+
 # Axiom | Compliance Portal
 
-**React · Material UI · Vite**
+`React` &nbsp; `Material UI` &nbsp; `Vite`
 
 A simulated employee compliance workspace with policy declarations, compliance forms and reporting.
+
+[**Open the existing demo**](https://complaince-system.vercel.app) · [Start here](#start-here) · [What Is This?](#what-is-this) · [Live Demo](#live-demo) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Interactive demo | What to explore |
+| :--- | :--- |
+| **Policy declarations** | Compliance forms |
+| **Reporting** | See the implementation and project-specific notes below. |
 
 ## Start here
 
@@ -10,16 +23,16 @@ Open the [demo](https://complaince-system.vercel.app) and inspect declaration fo
 
 | Code & documentation | Where to start |
 | --- | --- |
-| Core entry point | [forms](src/forms) |
-| Implementation reference | [Dashboard.jsx](src/pages/Dashboard.jsx) |
-| Implementation reference | [Reports.jsx](src/pages/Reports.jsx) |
-| Additional reference | [AppContext.jsx](src/context/AppContext.jsx) |
+| Start with | [forms](src/forms) |
+| Implementation | [Dashboard.jsx](src/pages/Dashboard.jsx) |
+| Implementation | [Reports.jsx](src/pages/Reports.jsx) |
+| Reference | [AppContext.jsx](src/context/AppContext.jsx) |
 
 > Portfolio project. The notes below describe the intended implementation and setup; deployment, performance and security claims require independent validation.
 
 ---
 
-## Detailed project notes
+## Implementation guide
 
 <div align="center">
 
@@ -299,3 +312,7 @@ MIT — see [LICENSE](LICENSE) for details.
 *Demonstrating enterprise React patterns, SEBI-domain compliance workflows, fiscal-year state logic, and Material UI v5 — the kind of system a compliance team at an Indian AMC would actually use.*
 
 </div>
+
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
